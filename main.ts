@@ -1,0 +1,2 @@
+import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
+readdirSync('/input').map($=> writeFileSync('/output/'+$.slice(0, - 2) + 'out', readFileSync('/input/'+$).map($=>$^32/(26>($|32)-97>>> 0))))
